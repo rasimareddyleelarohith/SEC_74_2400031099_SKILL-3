@@ -19,6 +19,6 @@
         <property name="show_sql">true</property>
 
           <!--  REQUIRED -->
-        <mapping class="com.klu.entiy.Product" />
+        <mapping class="com.klu.entity.Product" />
     </session-factory>
 </hibernate-configuration>
